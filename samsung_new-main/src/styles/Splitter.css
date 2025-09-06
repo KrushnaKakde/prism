@@ -1,0 +1,38 @@
+/* Splitter Component Styles */
+.splitter {
+  background-color: #eff6ff;
+  border-radius: 8px;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.splitter:hover {
+  background-color: #dbeafe;
+}
+
+/* Custom scrollbar styles for confidentiality content */
+.confidentiality-text::-webkit-scrollbar {
+  width: 8px;
+}
+
+.confidentiality-text::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 8px;
+}
+
+.confidentiality-text::-webkit-scrollbar-thumb {
+  background-color: #eff6ff;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.confidentiality-text::-webkit-scrollbar-thumb:hover {
+  background-color: #dbeafe;
+}
+
+/* Firefox scrollbar */
+.confidentiality-text {
+  scrollbar-width: thin;
+  scrollbar-color: #eff6ff #f1f5f9;
+}
